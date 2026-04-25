@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-control-travel-sandbox"
+version = "0.1.0"
+description = "Learning sandbox for Agent Control with a travel planner"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+  "agent-control-sdk",
+  "python-dotenv",
+  "strands-agents[openai]",
+]
+
+[project.scripts]
+travel-sandbox = "src.main:main"
+
+[tool.setuptools]
+packages = ["src"]
